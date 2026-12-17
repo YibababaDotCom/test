@@ -1,55 +1,55 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="CCTV-5体育 线路A" tvg-name="CCTV-5体育 线路A",CCTV-5体育 线路A
-http://204.12.224.154:82/live/cctv5.m3u8?jsbt=1797458033&jsbk=01c02b556ff0076c8f35ac74305391a0
+http://204.12.224.154:82/live/cctv5.m3u8?jsbt=1797475456&jsbk=f369d4b9092ba25ba21f8c09079be32d
 #EXTINF:-1 tvg-id="CCTV-5体育 线路B" tvg-name="CCTV-5体育 线路B",CCTV-5体育 线路B
 http://198.204.228.26/live/cctv5hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-5体育 线路C" tvg-name="CCTV-5体育 线路C",CCTV-5体育 线路C
 http://111.228.4.117:6789/migu720p.php?id=641886683
 #EXTINF:-1 tvg-id="CCTV-5+体育赛事" tvg-name="CCTV-5+体育赛事",CCTV-5+体育赛事
-http://204.12.224.154:82/live/cctv5p.m3u8?jsbt=1797458049&jsbk=41e95fe0399d28453623a44f73990e14
+http://204.12.224.154:82/live/cctv5p.m3u8?jsbt=1797475472&jsbk=66244a293f38bf9ce620ea7aab98b434
 #EXTINF:-1 tvg-id="CCTV-16奥林匹克" tvg-name="CCTV-16奥林匹克",CCTV-16奥林匹克
-http://204.12.207.154:82/live/cctv16.m3u8?jsbt=1797458049&jsbk=6b3c98165b811cf1442dc159a8ea160e
+http://204.12.207.154:82/live/cctv16.m3u8?jsbt=1797475472&jsbk=ae365e4727cae9bf4d034e97a741512c
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育",广东体育
-http://198.204.234.58:82/live/gdty.m3u8?jsbt=1797458050&jsbk=ee6c2c95b86f98f0c4e99ba0a81745f3
+http://198.204.234.58:82/live/gdty.m3u8?jsbt=1797475473&jsbk=73ddc2cc31abaea7f9f54b0d8da74827
 #EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育",五星体育
-http://192.187.115.106:82/live/wxty.m3u8?jsbt=1797458050&jsbk=480a5cc397f5ff4b5f72e19eb52be3dd
+http://192.187.115.106:82/live/wxty.m3u8?jsbt=1797475473&jsbk=c7d921a3d0f1b8fe2925187b871514ca
 #EXTINF:-1 tvg-id="高尔夫网球" tvg-name="高尔夫网球",高尔夫网球
-http://204.12.207.154:82/live/gefwq.m3u8?jsbt=1797458050&jsbk=44c5a777c19ca2a1d3b75d2ea65c62fe
+http://204.12.207.154:82/live/gefwq.m3u8?jsbt=1797475473&jsbk=9ae37c1e77d43412a481669b344995c2
 #EXTINF:-1 tvg-id="央视台球" tvg-name="央视台球",央视台球
-http://69.30.242.162:82/live/ystq.m3u8?jsbt=1797458050&jsbk=19d9ab39f1043c49d0ba5fb9594a8c91
+http://142.54.178.42:82/live/ystq.m3u8?jsbt=1797475473&jsbk=f8de326685daebd72b2285cb291eb786
 #EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐",风云音乐
-http://198.204.229.234:82/live/fyyy.m3u8?jsbt=1797458050&jsbk=0017902b7d12b093012f9b9439b6871e
+http://198.204.229.234:82/live/fyyy.m3u8?jsbt=1797475473&jsbk=7f892a4dd93353db9f6bce9f4674b165
 #EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球",风云足球
-http://173.208.128.194:82/live/fyzq.m3u8?jsbt=1797458051&jsbk=c631758215cec609f0b91715255847b5
+http://198.204.229.234:82/live/fyzq.m3u8?jsbt=1797475473&jsbk=0b5cc3d79b9c755c0d37fdab1d3d8c7f
 #EXTINF:-1 tvg-id="风云剧场" tvg-name="风云剧场",风云剧场
-http://69.30.238.178:82/live/fyjc.m3u8?jsbt=1797458051&jsbk=4f1b5f335e7b1c4d029d2c8bb3317679
+http://173.208.177.34:82/live/fyjc.m3u8?jsbt=1797475474&jsbk=5be0e34ace20a07bf3b15ff8d2ac6df8
 #EXTINF:-1 tvg-id="怀旧剧场" tvg-name="怀旧剧场",怀旧剧场
-http://74.91.16.250:82/live/hjjc.m3u8?jsbt=1797458051&jsbk=533dcd94b5309dc0f0920ebaba1a43c8
+http://173.208.177.34:82/live/hjjc.m3u8?jsbt=1797475474&jsbk=8a6e7cfca58b6d9d8f705a88e6d9df51
 #EXTINF:-1 tvg-id="第一剧场" tvg-name="第一剧场",第一剧场
-http://69.30.238.178:82/live/dyjc.m3u8?jsbt=1797458051&jsbk=828321fb09ecb56c0d2bf1411a487573
+http://173.208.177.34:82/live/dyjc.m3u8?jsbt=1797475474&jsbk=d7d785bb652dde1eaf69659aee83886d
 #EXTINF:-1 tvg-id="世界地理" tvg-name="世界地理",世界地理
-http://69.30.196.146:82/live/sjdl.m3u8?jsbt=1797458051&jsbk=b41308ac3cff677ece9e2d93932fd6ea
+http://69.30.196.146:82/live/sjdl.m3u8?jsbt=1797475474&jsbk=7bb9c8a49452d76fea39c5d5f7fea2d6
 #EXTINF:-1 tvg-id="女性时尚" tvg-name="女性时尚",女性时尚
-http://198.204.229.234:82/live/nxss.m3u8?jsbt=1797458051&jsbk=ba1245cb26ec38f509f2b9df916b98bb
+http://69.30.254.58:82/live/nxss.m3u8?jsbt=1797475474&jsbk=e635616c3057ad4780fe65184845101c
 #EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影",CHC动作电影
-http://69.30.245.194:82/live/chcdz.m3u8?jsbt=1797458052&jsbk=5b5a53f93e1d2cc5c24f538b1b11d2c2
+http://69.30.245.194:82/live/chcdz.m3u8?jsbt=1797475475&jsbk=2b902364b3e2180fc5a02646ce3e78b4
 #EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院",CHC家庭影院
-http://69.30.245.194:82/live/chcjt.m3u8?jsbt=1797458052&jsbk=6e35992dfe716d8b98c08c2595d8cdfd
+http://69.30.245.194:82/live/chcjt.m3u8?jsbt=1797475475&jsbk=2eb7890768f75e611ec25d06fc0f27e0
 #EXTINF:-1 tvg-id="CHC影迷电影" tvg-name="CHC影迷电影",CHC影迷电影
-http://69.30.245.194:82/live/chchd.m3u8?jsbt=1797458052&jsbk=df11b8b640d8ac9b84afafd06981755a
+http://69.30.245.194:82/live/chchd.m3u8?jsbt=1797475475&jsbk=42f0f1c0eea47f388d84cea856824e9c
 #EXTINF:-1 tvg-id="老故事" tvg-name="老故事",老故事
-http://173.208.188.114:82/live/lgs.m3u8?jsbt=1797458052&jsbk=235d5307c34f36c2529988bafad353a1
+http://107.150.52.50:82/live/lgs.m3u8?jsbt=1797475475&jsbk=fe1b73a02170ce25a5868bf079e22da6
 #EXTINF:-1 tvg-id="发现之旅" tvg-name="发现之旅",发现之旅
-http://173.208.188.114:82/live/fxzl.m3u8?jsbt=1797458052&jsbk=3e485948e1892ece99bab375367effb5
+http://107.150.52.50:82/live/fxzl.m3u8?jsbt=1797475475&jsbk=06cac15820c15c1680917e60b611202a
 #EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K",CCTV-4K
-http://198.204.240.250:82/live/cctv4k.m3u8?jsbt=1797458053&jsbk=af6c4dd99d354a78a10494713d1db15b&from=zbdq7
+http://107.150.52.50:82/live/cctv4k.m3u8?jsbt=1797475475&jsbk=1182aa79130d2d4a736212b88383e5fa&from=zbdq7
 #EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K",CCTV-8K
-http://198.204.240.250:82/live/cctv8k.m3u8?jsbt=1797458053&jsbk=0c39dd37585327e2d976cf41556c9c38&from=zbdq7
+http://107.150.52.50:82/live/cctv8k.m3u8?jsbt=1797475476&jsbk=a8db95d54a871543cf4ee6f6263a0a3a&from=zbdq7
 #EXTINF:-1 tvg-id="重温经典" tvg-name="重温经典",重温经典
-https://alicdn-gehua-live.5gtv.com.cn/live/CBN_XP_cwjdHD.m3u8?sourcenet=GEHUA&nonstr=a98d45da-be09-43a0-b161-9c804a32cb59&term=1797461440529&timestamp=1797457840529&sign=fd5064e8f7bb733425de161d90c02e99&t=1&v=206&auth_key=1797457840-0-0-52e118dc62430554713b679b24c02fb5
+https://alicdn-gehua-live.5gtv.com.cn/live/CBN_XP_cwjdHD.m3u8?sourcenet=GEHUA&nonstr=bd89a7f0-cc2c-49ce-a639-c26a50b36de2&term=1797479016281&timestamp=1797475416281&sign=3497975c94f5564f96ce0b6eec2ffd8c&t=1&v=206&auth_key=1797475416-0-0-70bec63425291e5a5bdf5ad54c565c6b
 #EXTINF:-1 tvg-id="周星驰电影" tvg-name="周星驰电影",周星驰电影
-http://198.204.228.26:88/applive/lbzxc.m3u8?u=4.246.119.69&t=1797458055&k=b0e087d8bf9984ceb73c836426deb0e2&a=zbdq7
+http://198.204.228.26:88/applive/lbzxc.m3u8?u=3.42.157.141&t=1797475478&k=292fb687f3a149409ec0866dbba9c644&a=zbdq7
 #EXTINF:-1 tvg-id="周润发电影" tvg-name="周润发电影",周润发电影
-http://198.204.228.26:88/applive/lbzrf.m3u8?u=4.246.119.69&t=1797458055&k=f64d3c193ddec8ec80b344e713f61f0b&a=zbdq7
+http://198.204.228.26:88/applive/lbzrf.m3u8?u=3.42.157.141&t=1797475478&k=88c0a43f3b5dff2fc2c2c81ed74f183c&a=zbdq7
 #EXTINF:-1 tvg-id="成龙电影" tvg-name="成龙电影",成龙电影
-http://198.204.228.26:88/applive/lbcl.m3u8?u=4.246.119.69&t=1797458055&k=bcf83df5c908de156bf241140d14ea07&a=zbdq7
+http://198.204.228.26:88/applive/lbcl.m3u8?u=3.42.157.141&t=1797475478&k=5b0293eb7e8c7844af0262618a6a8cb7&a=zbdq7
